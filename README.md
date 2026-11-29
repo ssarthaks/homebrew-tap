@@ -28,12 +28,12 @@ Fun desktop duck buddy for macOS with first-launch picker (Shuba Duck, Yellow Du
 brew install --cask ssarthaks/tap/myduck
 ```
 
-### Forma — File Converter
+### FileBuddy — File Converter
 Free, private, offline converter for images, PDFs, audio and video, with a customizable menu bar workspace. Nothing is uploaded; originals are never modified.  
-[forma.sarthaksharma.com.np](https://forma.sarthaksharma.com.np/) · Requires macOS 14 Sonoma or later (Apple Silicon & Intel)
+[filebuddy.sarthaksharma.com.np](https://filebuddy.sarthaksharma.com.np/) · Requires macOS 14 Sonoma or later (Apple Silicon & Intel)
 
 ```bash
-brew install --cask ssarthaks/tap/forma
+brew install --cask ssarthaks/tap/filebuddy
 ```
 
 ## Upgrade & Uninstall
@@ -43,7 +43,7 @@ brew update
 brew upgrade --cask clipbar
 brew upgrade --cask patrobar
 brew upgrade --cask myduck
-brew upgrade --cask forma
+brew upgrade --cask filebuddy
 
 # Uninstall (add --zap to remove local settings & app data):
 brew uninstall --cask clipbar
@@ -52,4 +52,4 @@ brew uninstall --zap --cask clipbar
 
 ## First launch
 
-Releases are not yet signed with an Apple Developer ID or notarized by Apple, so macOS blocks the first launch. Open **System Settings → Privacy & Security**, scroll to the message about the app (ClipBar, Patrobar, Forma), click **Open Anyway**, and confirm. You only need to do this once per version.
+Releases are not yet signed with an Apple Developer ID or notarized by Apple, so macOS blocks the first launch. Open **System Settings → Privacy & Security**, scroll to the message about the app (ClipBar, Patrobar, FileBuddy), click **Open Anyway**, and confirm. You only need to do this once per version.
