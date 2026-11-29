@@ -30,7 +30,7 @@ brew install --cask ssarthaks/tap/myduck
 
 ### Forma — File Converter
 Free, private, offline converter for images, PDFs, audio and video, with a customizable menu bar workspace. Nothing is uploaded; originals are never modified.  
-[ssarthaks.github.io/forma-dmg](https://ssarthaks.github.io/forma-dmg/) · Requires macOS 14 Sonoma or later (Apple Silicon & Intel)
+[forma.sarthaksharma.com.np](https://forma.sarthaksharma.com.np/) · Requires macOS 14 Sonoma or later (Apple Silicon & Intel)
 
 ```bash
 brew install --cask ssarthaks/tap/forma

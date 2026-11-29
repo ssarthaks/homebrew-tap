@@ -5,7 +5,7 @@ cask "forma" do
   url "https://github.com/ssarthaks/forma-dmg/releases/download/v#{version}/Forma-#{version}.dmg"
   name "Forma"
   desc "Private, offline file converter for images, PDFs, audio and video"
-  homepage "https://ssarthaks.github.io/forma-dmg/"
+  homepage "https://forma.sarthaksharma.com.np/"
 
   livecheck do
     url :url
