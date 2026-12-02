@@ -1,6 +1,6 @@
 cask "synckey" do
-  version "1.1.0"
-  sha256 "6e6ccb184ec2f80f96987c3e620e36900acabf1348b598286371a7b4e44cc704"
+  version "1.1.1"
+  sha256 "ed119ce5167b60bdae7ed91c3ec3c2c4b5361bacc4890b8d9649d27be763b9f3"
 
   url "https://github.com/ssarthaks/synckey-dmg/releases/download/v#{version}/SyncKey-#{version}.dmg"
   name "SyncKey"
