@@ -1,6 +1,6 @@
 cask "filebuddy" do
-  version "0.1.0"
-  sha256 "3261621c15a00eb721af81786f1584439fcd2de7ea2157fd367dd38882e4db94"
+  version "0.2.0"
+  sha256 "41133d573d83965d8b00befa2e4a00799af936b5856f779105d1a04f81be2fde"
 
   url "https://github.com/ssarthaks/filebuddy-dmg/releases/download/v#{version}/FileBuddy-#{version}.dmg"
   name "FileBuddy"
