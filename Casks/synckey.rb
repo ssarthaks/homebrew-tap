@@ -1,6 +1,6 @@
 cask "synckey" do
-  version "1.1.5"
-  sha256 "00a0c8366ee9ba40649f79667544d9113d192aab45ea57fa2da01c9e82b49ace"
+  version "1.1.6"
+  sha256 "fd6bf228c1b3a98cdc897908a79dfd82e1410db4ddd8f8108fb8aa6ce8195dad"
 
   url "https://github.com/ssarthaks/synckey-dmg/releases/download/v#{version}/SyncKey-#{version}.dmg"
   name "SyncKey"
@@ -12,6 +12,8 @@ cask "synckey" do
     strategy :github_latest
   end
 
+  # SyncKey installs its own updates (Settings → General → About & Updates).
+  auto_updates true
   depends_on macos: :sonoma
 
   app "SyncKey.app"
