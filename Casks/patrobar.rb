@@ -6,7 +6,7 @@ cask "patrobar" do
   name "Patrobar"
   name "Nepali Calendar"
   desc "Menu bar Bikram Sambat calendar with Nepali holidays"
-  homepage "https://patrobar.sarthaksharma.com.np/"
+  homepage "https://nepali-calendar.sarthaksharma.com.np/"
 
   livecheck do
     url :url

@@ -14,7 +14,7 @@ brew install --cask ssarthaks/tap/clipbar
 
 ### Patrobar — Nepali Calendar
 Free, lightweight, offline menu bar Bikram Sambat (BS) calendar with Government of Nepal holidays, festivals, desktop widgets, and tithi.  
-[patrobar.sarthaksharma.com.np](https://patrobar.sarthaksharma.com.np/) · Requires macOS 11 Big Sur or later (Apple Silicon & Intel)
+[nepali-calendar.sarthaksharma.com.np](https://nepali-calendar.sarthaksharma.com.np/) · Requires macOS 11 Big Sur or later (Apple Silicon & Intel)
 
 ```bash
 brew install --cask ssarthaks/tap/patrobar
