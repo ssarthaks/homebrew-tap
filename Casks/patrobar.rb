@@ -1,6 +1,6 @@
 cask "patrobar" do
-  version "3.7.0"
-  sha256 "b02d3e07397c0aedc84fd1b920640499c00632c38d5fa8efa4792428ed3fee12"
+  version "3.7.1"
+  sha256 "87e23923a48570013b068e37f69f98e3277df8a503328210c8651cbd40e94c58"
 
   url "https://github.com/ssarthaks/nepali-calendar-dmg/releases/download/desktop-v#{version}/Patrobar-#{version}.dmg"
   name "Patrobar"
