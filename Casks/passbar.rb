@@ -12,6 +12,8 @@ cask "passbar" do
     strategy :github_latest
   end
 
+  deprecate! date: "2026-12-29", because: "is no longer in production", replacement_cask: "ssarthaks/tap/synckey"
+
   depends_on macos: :sonoma
 
   app "PassBar.app"
@@ -24,6 +26,12 @@ cask "passbar" do
   ]
 
   caveats <<~EOS
+    PassBar is no longer in production. Please use SyncKey instead.
+    SyncKey keeps 2FA codes. It has no passwords yet and can't open PassBar
+    vaults, so if you already use PassBar, keep it and export a backup.
+    "brew uninstall --zap" deletes your PassBar vault.
+      https://passbar.sarthaksharma.com.np/download
+
     PassBar is ad-hoc signed without an Apple Developer ID certificate yet.
     macOS may block the first launch. To allow it, open
       System Settings → Privacy & Security
