@@ -1,6 +1,6 @@
 cask "passbar" do
-  version "1.0.3"
-  sha256 "adde3f5fcd07e668367295498e69193c46989ca8b7f290511172fb0c0cafdaa6"
+  version "1.0.4"
+  sha256 "5d4335a31698cb5a8650a9ac21e57f872da7dce21004384b4868e01f21752eea"
 
   url "https://github.com/ssarthaks/passbar-dmg/releases/download/v#{version}/PassBar-#{version}.dmg"
   name "PassBar"
@@ -27,8 +27,8 @@ cask "passbar" do
 
   caveats <<~EOS
     PassBar is no longer in production. Please use SyncKey instead.
-    SyncKey keeps 2FA codes. It has no passwords yet and can't open PassBar
-    vaults, so if you already use PassBar, keep it and export a backup.
+    SyncKey 3.0 or later keeps passwords and 2FA codes, and brings your
+    PassBar vault over. Export a backup in PassBar first.
     "brew uninstall --zap" deletes your PassBar vault.
       https://passbar.sarthaksharma.com.np/download
 
