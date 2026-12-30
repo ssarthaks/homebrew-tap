@@ -1,10 +1,10 @@
 cask "synckey" do
-  version "2.2.0"
-  sha256 "da31f932e36c1e2d183bfb3718a55f2641c05aa9f9f01432c34e649e93ba42e2"
+  version "3.0.0"
+  sha256 "b5f5449cb1f209da0ed272f126c962b414b9b719ddd8bf3c858d1cc35c6bce8d"
 
   url "https://github.com/ssarthaks/synckey-dmg/releases/download/v#{version}/SyncKey-#{version}.dmg"
   name "SyncKey"
-  desc "Universal offline-first 2FA authenticator for the macOS menu bar with Liquid Glass UI"
+  desc "Offline 2FA authenticator and password manager for the menu bar"
   homepage "https://synckey.sarthaksharma.com.np/"
 
   livecheck do
@@ -26,6 +26,9 @@ cask "synckey" do
   ]
 
   caveats <<~EOS
+    "brew uninstall --zap" deletes your 2FA codes and your passwords.
+    Save a backup in SyncKey first.
+
     SyncKey is ad-hoc signed without an Apple Developer ID certificate yet.
     macOS may block the first launch. To allow it, open
       System Settings → Privacy & Security
